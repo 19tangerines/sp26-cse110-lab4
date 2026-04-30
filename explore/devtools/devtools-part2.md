@@ -1,0 +1,2 @@
+1. the bug was that the numbers entered were being processed as strings, and so when they were added together, they were concatenated, leading to the incorreect output. 
+2. I fixed it by just converting the strings to integers first using Number()
